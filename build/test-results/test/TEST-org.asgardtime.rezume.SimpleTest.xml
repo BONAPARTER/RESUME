@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.asgardtime.rezume.SimpleTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-09T21:06:35.793Z" hostname="Y3_MAX" time="0.006">
+  <properties/>
+  <testcase name="testExample()" classname="org.asgardtime.rezume.SimpleTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

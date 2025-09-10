@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.asgardtime.rezume.RezumeApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-09T21:06:35.749Z" hostname="Y3_MAX" time="0.04">
+  <properties/>
+  <testcase name="contextLoads()" classname="org.asgardtime.rezume.RezumeApplicationTests" time="0.04"/>
+  <system-out><![CDATA[2025-09-10T00:06:27.582+03:00  INFO 16064 --- [rezume] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.asgardtime.rezume.RezumeApplicationTests]: RezumeApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-09-10T00:06:27.602+03:00  INFO 16064 --- [rezume] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.asgardtime.rezume.RezumeApplication for test class org.asgardtime.rezume.RezumeApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.4)
+
+2025-09-10T00:06:27.651+03:00  INFO 16064 --- [rezume] [    Test worker] o.a.rezume.RezumeApplicationTests        : Starting RezumeApplicationTests using Java 21.0.8 with PID 16064 (started by ilyag in D:\JAVA_CURS\RESUME)
+2025-09-10T00:06:27.651+03:00  INFO 16064 --- [rezume] [    Test worker] o.a.rezume.RezumeApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-09-10T00:06:28.247+03:00  INFO 16064 --- [rezume] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-10T00:06:28.330+03:00  INFO 16064 --- [rezume] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 69 ms. Found 2 JPA repository interfaces.
+2025-09-10T00:06:29.219+03:00  INFO 16064 --- [rezume] [    Test worker] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.5.1 by Redgate
+2025-09-10T00:06:29.220+03:00  INFO 16064 --- [rezume] [    Test worker] o.f.c.internal.license.VersionPrinter    : See what's new here: https://flywaydb.org/documentation/learnmore/releaseNotes#9.5.1
+2025-09-10T00:06:29.220+03:00  INFO 16064 --- [rezume] [    Test worker] o.f.c.internal.license.VersionPrinter    : 
+2025-09-10T00:06:29.228+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.core.internal.util.FeatureDetector   : AWS SDK available: false
+2025-09-10T00:06:29.228+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.core.internal.util.FeatureDetector   : Google Cloud Storage available: false
+2025-09-10T00:06:29.229+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Scanning for classpath resources at 'classpath:db/callback' ...
+2025-09-10T00:06:29.229+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Determining location urls for classpath:db/callback using ClassLoader jdk.internal.loader.ClassLoaders$AppClassLoader@33909752 ...
+2025-09-10T00:06:29.229+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Unable to resolve location classpath:db/callback.
+2025-09-10T00:06:29.230+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Scanning for classpath resources at 'classpath:db/migration' ...
+2025-09-10T00:06:29.230+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Determining location urls for classpath:db/migration using ClassLoader jdk.internal.loader.ClassLoaders$AppClassLoader@33909752 ...
+2025-09-10T00:06:29.231+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Scanning URL: file:/D:/JAVA_CURS/RESUME/build/resources/main/db/migration
+2025-09-10T00:06:29.232+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.core.internal.util.FeatureDetector   : JBoss VFS v2 available: false
+2025-09-10T00:06:29.235+03:00 DEBUG 16064 --- [rezume] [    Test worker] i.s.c.FileSystemClassPathLocationScanner : Scanning starting at classpath root in filesystem: D:\JAVA_CURS\RESUME\build\resources\main\
+2025-09-10T00:06:29.236+03:00 DEBUG 16064 --- [rezume] [    Test worker] i.s.c.FileSystemClassPathLocationScanner : Scanning for resources in path: D:\JAVA_CURS\RESUME\build\resources\main\db\migration (db/migration)
+2025-09-10T00:06:29.241+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Found resource: db/migration/V1__Сreate_schema.sql
+2025-09-10T00:06:29.242+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Found resource: db/migration/V2__Insert_tables.sql
+2025-09-10T00:06:29.242+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.classpath.ClassPathScanner     : Scanning for classes at classpath:db/migration
+2025-09-10T00:06:29.252+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.resource.ResourceNameValidator   : Validating V2__Insert_tables.sql
+2025-09-10T00:06:29.254+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.resource.ResourceNameValidator   : Validating V1__Сreate_schema.sql
+2025-09-10T00:06:29.258+03:00  INFO 16064 --- [rezume] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-10T00:06:29.720+03:00  INFO 16064 --- [rezume] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@70aa03c0
+2025-09-10T00:06:29.725+03:00  INFO 16064 --- [rezume] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-10T00:06:29.811+03:00  INFO 16064 --- [rezume] [    Test worker] o.f.c.i.database.base.BaseDatabaseType   : Database: jdbc:postgresql://localhost:5555/bd (PostgreSQL 15.13)
+2025-09-10T00:06:29.812+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.database.base.BaseDatabaseType   : Driver  : PostgreSQL JDBC Driver 42.7.5
+2025-09-10T00:06:29.816+03:00 DEBUG 16064 --- [rezume] [    Test worker] org.flywaydb.core.FlywayExecutor         : DDL Transactions Supported: true
+2025-09-10T00:06:29.820+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.SchemaHistoryFactory           : Schemas: 
+2025-09-10T00:06:29.821+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.s.SchemaHistoryFactory           : Default schema: null
+2025-09-10T00:06:29.856+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.c.i.c.SqlScriptCallbackFactory       : Scanning for SQL callbacks ...
+2025-09-10T00:06:29.885+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.core.internal.command.DbValidate     : Validating migrations ...
+2025-09-10T00:06:29.921+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.core.internal.scanner.Scanner        : Filtering out resource: db/migration/V2__Insert_tables.sql (filename: V2__Insert_tables.sql)
+2025-09-10T00:06:29.922+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.core.internal.scanner.Scanner        : Filtering out resource: db/migration/V1__Сreate_schema.sql (filename: V1__Сreate_schema.sql)
+2025-09-10T00:06:29.969+03:00  INFO 16064 --- [rezume] [    Test worker] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.081s)
+2025-09-10T00:06:29.977+03:00 DEBUG 16064 --- [rezume] [    Test worker] o.f.core.internal.command.DbSchemas      : Skipping creation of existing schema: "public"
+2025-09-10T00:06:30.026+03:00  INFO 16064 --- [rezume] [    Test worker] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 2
+2025-09-10T00:06:30.029+03:00  INFO 16064 --- [rezume] [    Test worker] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2025-09-10T00:06:30.064+03:00 DEBUG 16064 --- [rezume] [    Test worker] org.flywaydb.core.FlywayExecutor         : Memory usage: 35 of 74M
+2025-09-10T00:06:30.421+03:00  INFO 16064 --- [rezume] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-10T00:06:30.686+03:00  INFO 16064 --- [rezume] [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2025-09-10T00:06:30.819+03:00  INFO 16064 --- [rezume] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-10T00:06:31.177+03:00  INFO 16064 --- [rezume] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-10T00:06:31.276+03:00  WARN 16064 --- [rezume] [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-10T00:06:31.318+03:00  INFO 16064 --- [rezume] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 15.13
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-10T00:06:32.646+03:00  INFO 16064 --- [rezume] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-10T00:06:32.650+03:00  INFO 16064 --- [rezume] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-10T00:06:32.990+03:00  INFO 16064 --- [rezume] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-10T00:06:32.992+03:00  WARN 16064 --- [rezume] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001002: Using built-in connection pool (not intended for production use)
+2025-09-10T00:06:33.025+03:00  WARN 16064 --- [rezume] [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-10T00:06:33.034+03:00  INFO 16064 --- [rezume] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5555/bd]
+	Database driver: org.postgresql.Driver
+	Database version: 15.13
+	Autocommit mode: false
+	Isolation level: undefined/unknown
+	Minimum pool size: 1
+	Maximum pool size: 20
+2025-09-10T00:06:33.162+03:00  INFO 16064 --- [rezume] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+]]>&#x1f539;<![CDATA[ 111111111111111111111111111111: employeeServices.org.asgardtime.rezume.service.EmployeeServices
+]]>&#x1f539;<![CDATA[ 1111111111111111111111111111111111: employeeNotificationController.org.asgardtime.rezume.RestController.EmployeeNotificationController
+2025-09-10T00:06:34.620+03:00  WARN 16064 --- [rezume] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-10T00:06:34.670+03:00  INFO 16064 --- [rezume] [    Test worker] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2025-09-10T00:06:35.714+03:00  INFO 16064 --- [rezume] [    Test worker] o.a.rezume.RezumeApplicationTests        : Started RezumeApplicationTests in 8.101 seconds (process running for 11.105)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
